@@ -110,16 +110,16 @@ AI Engineer & Full-Stack Developer at **TNT Innovations** and BSAI Undergraduate
 
 ### 💼 Featured Projects
 
-**🤖 [Chaty-Waty](https://github.com/minhajasghar/chaty-waty)** — AI Multi-Platform Customer Service System 🔒
-`Laravel` `CrewAI` `Python` `Gemini API` `Meta APIs` `Lazada` `MySQL`
-Multi-platform AI customer service system automating support across Facebook, Instagram, WhatsApp, and e-commerce marketplaces with a CrewAI-based multi-agent architecture for context-aware, order-aware responses. *(Built at TNT Innovations — code private, architecture & demo in README)*
-↳ AI Agent: [CrewAI-MySQL-Agent](https://github.com/minhajasghar/CrewAI-MySQL-Agent)
+🎨 [BrandFlux](https://github.com/minhajasghar/brandflux) — AI Brand Studio & Social Automation Platform 🔒 Next.js 14 FastAPI TypeScript Gemini AI OAuth APIs SQLAlchemy Playwright Production SaaS platform (live at brandflux.tntinnov.com) that extracts brand DNA to generate 1K–4K creatives and multi-slide carousels, publishes and schedules directly across Facebook, Instagram, LinkedIn, X, and TikTok via OAuth, and runs an Autopilot agent, team approval workflows, and live multi-platform analytics. (Code private, architecture & demo in README)
 
 **🚀 [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)** — Restaurant Intelligence System
 `YOLOv8-Pose` `Flask` `OpenCV` `RTSP` `Gemini API`
 Real-time restaurant intelligence system using live IP camera feeds to track staff movement, analyze peak-hour activity, automate salary/attendance insights, and send Telegram alerts — built for real-world deployment, not just a demo.
 
-🎨 [BrandFlux](https://github.com/minhajasghar/brandflux) — AI Brand Studio & Social Automation Platform 🔒 Next.js 14 FastAPI TypeScript Gemini AI OAuth APIs SQLAlchemy Playwright Production SaaS platform (live at brandflux.tntinnov.com) that extracts brand DNA to generate 1K–4K creatives and multi-slide carousels, publishes and schedules directly across Facebook, Instagram, LinkedIn, X, and TikTok via OAuth, and runs an Autopilot agent, team approval workflows, and live multi-platform analytics. (Code private, architecture & demo in README)
+**🤖 [Chaty-Waty](https://github.com/minhajasghar/chaty-waty)** — AI Multi-Platform Customer Service System 🔒
+`Laravel` `CrewAI` `Python` `Gemini API` `Meta APIs` `Lazada` `MySQL`
+Multi-platform AI customer service system automating support across Facebook, Instagram, WhatsApp, and e-commerce marketplaces with a CrewAI-based multi-agent architecture for context-aware, order-aware responses. *(Built at TNT Innovations — code private, architecture & demo in README)*
+↳ AI Agent: [CrewAI-MySQL-Agent](https://github.com/minhajasghar/CrewAI-MySQL-Agent)
 
 **📋 [TNT Pulse](https://github.com/minhajasghar/tnt-pulse)** — Internal Project Management System 🔒
 `Next.js 16` `Node.js` `MySQL` `TypeScript` `PM2` `Apache2`
