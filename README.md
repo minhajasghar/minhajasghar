@@ -119,9 +119,7 @@ Multi-platform AI customer service system automating support across Facebook, In
 `YOLOv8-Pose` `Flask` `OpenCV` `RTSP` `Gemini API`
 Real-time restaurant intelligence system using live IP camera feeds to track staff movement, analyze peak-hour activity, automate salary/attendance insights, and send Telegram alerts — built for real-world deployment, not just a demo.
 
-**🎨 [BrandFlux](https://github.com/minhajasghar/brandflux)** — AI Brand Content Generator
-`Next.js` `FastAPI` `Gemini AI` `Web Scraping`
-AI-powered brand content generator that scrapes a website to extract brand identity and auto-generates daily multi-platform social content for Instagram, LinkedIn, and Facebook.
+🎨 [BrandFlux](https://github.com/minhajasghar/brandflux) — AI Brand Studio & Social Automation Platform 🔒 Next.js 14 FastAPI TypeScript Gemini AI OAuth APIs SQLAlchemy Playwright Production SaaS platform (live at brandflux.tntinnov.com) that extracts brand DNA to generate 1K–4K creatives and multi-slide carousels, publishes and schedules directly across Facebook, Instagram, LinkedIn, X, and TikTok via OAuth, and runs an Autopilot agent, team approval workflows, and live multi-platform analytics. (Code private, architecture & demo in README)
 
 **📋 [TNT Pulse](https://github.com/minhajasghar/tnt-pulse)** — Internal Project Management System 🔒
 `Next.js 16` `Node.js` `MySQL` `TypeScript` `PM2` `Apache2`
