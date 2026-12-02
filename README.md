@@ -110,7 +110,8 @@ AI Engineer & Full-Stack Developer at **TNT Innovations** and BSAI Undergraduate
 
 ### 💼 Featured Projects
 
-🎨 [BrandFlux](https://github.com/minhajasghar/brandflux) — AI Brand Studio & Social Automation Platform 🔒 Next.js 14 FastAPI TypeScript Gemini AI OAuth APIs SQLAlchemy Playwright Production SaaS platform (live at brandflux.tntinnov.com) that extracts brand DNA to generate 1K–4K creatives and multi-slide carousels, publishes and schedules directly across Facebook, Instagram, LinkedIn, X, and TikTok via OAuth, and runs an Autopilot agent, team approval workflows, and live multi-platform analytics. (Code private, architecture & demo in README)
+🎨 [BrandFlux](https://github.com/minhajasghar/brandflux) — AI Brand Studio & Social Automation Platform 🔒 
+`Next.js 14` `FastAPI` `TypeScript` `Gemini AI` `OAuth APIs` `SQLAlchemy` Playwright Production SaaS platform (live at brandflux.tntinnov.com) that extracts brand DNA to generate 1K–4K creatives and multi-slide carousels, publishes and schedules directly across Facebook, Instagram, LinkedIn, X, and TikTok via OAuth, and runs an Autopilot agent, team approval workflows, and live multi-platform analytics. (Code private, architecture & demo in README)
 
 **🚀 [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)** — Restaurant Intelligence System
 `YOLOv8-Pose` `Flask` `OpenCV` `RTSP` `Gemini API`
