@@ -122,9 +122,7 @@ Real-time restaurant intelligence system using live IP camera feeds to track sta
 Multi-platform AI customer service system automating support across Facebook, Instagram, WhatsApp, and e-commerce marketplaces with a CrewAI-based multi-agent architecture for context-aware, order-aware responses. *(Built at TNT Innovations — code private, architecture & demo in README)*
 ↳ AI Agent: [CrewAI-MySQL-Agent](https://github.com/minhajasghar/CrewAI-MySQL-Agent)
 
-**📋 [TNT Pulse](https://github.com/minhajasghar/tnt-pulse)** — Internal Project Management System 🔒
-`Next.js 16` `Node.js` `MySQL` `TypeScript` `PM2` `Apache2`
-Full-scale internal project management tool for TNT Innovations — role-based access, project/task/subscription tracking, escalating alert engine, and announcement broadcasting. Deployed independently on a self-managed VPS. *(Code private, architecture & demo in README)*
+📘 [KaamBook](https://github.com/minhajasghar/Kaambook) — AI Multi-Trade Workforce & Operations SaaS 🔒 `Next.js 15` `NestJS` `TypeScript` `Flutter` `Gemini 2.5 Flash` `SQLite` `PWA` Multi-trade, Urdu-first owner–worker platform for Pakistan supporting 10 built-in trades plus **AI Custom Professions**, **Gemini Vision receipt reading**, WhatsApp-style voice/photo task proofs, offline-first sync, payroll/payslips, PKR finance, manual JazzCash/Easypaisa/Bank billing, and a dedicated SaaS Admin Control portal. *(Built at TNT Innovations — code private, architecture & demo in README)*
 
 **🌱 [MRS Agro Chemicals](https://github.com/minhajasghar/mrs-agro-chemicals)** — Agri E-Commerce & Admin Platform
 `Next.js 14` `Tailwind` `Node.js` `Prisma` `PostgreSQL` `JWT`
