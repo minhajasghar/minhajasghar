@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/header-v4.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <img src="./assets/header-v5.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+</p>
+
+<p align="center">
+  <img src="./assets/marquee.svg" alt="Computer Vision · Multi-Agent Systems · Generative AI · Full-Stack AI" width="100%">
 </p>
 
 <p align="center">
@@ -16,9 +20,13 @@ I build AI systems that run in production — computer vision on live cameras, m
   <img src="./assets/proof.svg" alt="10+ projects built · 6 platforms live on Brandflux · 4 customer channels · 263 tests passing on KaamBook" width="100%">
 </p>
 
-## Selected work
+<p align="center">
+  <img src="./assets/heading-selected-work.svg" alt="Selected work — systems, not demos" width="100%">
+</p>
 
 ### 01 · [Brandflux](https://github.com/minhajasghar/brandflux) — *live at [brandflux.tntinnov.com](https://brandflux.tntinnov.com)*
+
+<img src="./assets/banners/brandflux.svg" alt="" width="100%">
 
 AI brand studio that creates, schedules and publishes across six platforms, with team approvals and live analytics.
 
@@ -28,6 +36,8 @@ AI brand studio that creates, schedules and publishes across six platforms, with
 
 ### 02 · [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)
 
+<img src="./assets/banners/stafflytics.svg" alt="" width="100%">
+
 Workforce intelligence from existing IP cameras: staff tracking, automated attendance, peak-hour analysis and payroll insights.
 
 *YOLO · OpenCV · Flask · RTSP · Gemini API*
@@ -35,6 +45,8 @@ Workforce intelligence from existing IP cameras: staff tracking, automated atten
 ---
 
 ### 03 · [Chaty-Waty](https://github.com/minhajasghar/chaty-waty)
+
+<img src="./assets/banners/chaty-waty.svg" alt="" width="100%">
 
 Multi-agent customer service across Facebook, Instagram, WhatsApp and Lazada — order-aware replies, with human handover.
 
@@ -44,6 +56,8 @@ Multi-agent customer service across Facebook, Instagram, WhatsApp and Lazada —
 
 ### 04 · [KaamBook](https://github.com/minhajasghar/Kaambook)
 
+<img src="./assets/banners/kaambook.svg" alt="" width="100%">
+
 Urdu-first owner–worker platform for Pakistan's trades: voice and photo proofs, AI receipt reading, offline sync and payroll.
 
 *Next.js · NestJS · Flutter · Gemini Vision · PWA*
@@ -51,6 +65,8 @@ Urdu-first owner–worker platform for Pakistan's trades: voice and photo proofs
 ---
 
 ### 05 · [MRS Agro Chemicals](https://github.com/minhajasghar/mrs-agro-chemicals)
+
+<img src="./assets/banners/mrs-agro.svg" alt="" width="100%">
 
 Bilingual corporate website and admin platform for an agribusiness client: catalogue, franchise inquiries and content management.
 
@@ -63,11 +79,17 @@ Bilingual corporate website and admin platform for an agribusiness client: catal
 **01 — Start with the operation, not the model.**
 The business problem decides the architecture — never the other way round.
 
+*Brandflux began as one question: why does a brand still post by hand?*
+
 **02 — Ship end to end.**
 Model, backend, interface and deployment are one job, and I own all of it.
 
+*KaamBook runs from a worker's voice note to the owner's payroll — one system, start to finish.*
+
 **03 — Keep a human in control where it matters.**
 Approvals, handovers and owner sign-off are designed in, not bolted on.
+
+*Chaty-Waty answers on its own, and hands over to a person the moment a conversation needs one.*
 
 ## Stack
 
