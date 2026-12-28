@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="84" viewBox="0 0 320 84" role="img" aria-label="Portfolio">
-  <rect x="1" y="1" width="318" height="82" rx="41" fill="#f6f1e7" stroke="#e7dcc8" stroke-width="2"/>
-  <circle cx="52" cy="42" r="17" fill="none" stroke="#171512" stroke-width="3"/><path d="M35 42h34M52 25c6 6 6 28 0 34M52 25c-6 6-6 28 0 34" fill="none" stroke="#171512" stroke-width="2"/>
-  <circle cx="90" cy="42" r="4" fill="#e4572e"/>
-  <text x="112" y="53" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#171512">Portfolio</text>
-</svg>

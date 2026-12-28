@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Minhaj Asghar — AI Engineer">
-  <rect width="1200" height="320" fill="#f6f1e7"/>
-  <rect x="14" y="14" width="1172" height="292" fill="none" stroke="#e7dcc8" stroke-width="2"/>
-  <text x="1110" y="238" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="205"><tspan fill="#171512" fill-opacity="0.22">M</tspan><tspan font-style="italic" fill="#e4572e" fill-opacity="0.50">A</tspan></text>
-  <text x="90" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#171512">Minhaj <tspan font-style="italic" fill="#e4572e">Asghar</tspan></text>
-  <rect x="94" y="186" width="64" height="4" fill="#e4572e"/>
-  <text x="94" y="238" font-family="Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="9" fill="#171512">AI ENGINEER</text>
-</svg>
