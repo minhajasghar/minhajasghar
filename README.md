@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/header-v10.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <img src="./assets/header-v11.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://minhajasghar.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/minhajasghar">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:minhajasghar5@gmail.com">Email</a>
+  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio.svg" alt="Portfolio" width="205"></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin.svg" alt="LinkedIn" width="205"></a>
+  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email.svg" alt="Email" width="205"></a>
 </p>
 
 I build and ship AI-powered products — from computer vision systems running on live cameras to multi-agent platforms handling real customer interactions.
