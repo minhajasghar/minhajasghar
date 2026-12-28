@@ -71,16 +71,16 @@ Human approvals, reliable workflows, practical interfaces and operational contro
 
 ## Technical Stack
 
-**AI & Machine Learning**
+**AI & Machine Learning**  
 Python · Machine Learning · Generative AI · Gemini AI · LangChain · RAG · CrewAI · Multi-Agent Systems
 
-**Computer Vision**
+**Computer Vision**  
 YOLO · OpenCV · Object Detection · Pose Estimation · Face Recognition · Real-Time Video Processing
 
-**Full-Stack Development**
+**Full-Stack Development**  
 TypeScript · JavaScript · Next.js · React · Node.js · FastAPI · Flask · Laravel · NestJS
 
-**Databases & Infrastructure**
+**Databases & Infrastructure**  
 PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 · Vercel · VPS Deployment
 
 ---
