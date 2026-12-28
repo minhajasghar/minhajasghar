@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-label="Brandflux — AI-powered brand management for content creation, approvals and publishing across six social platforms, with team collaboration and analytics.">
-  <rect x="1" y="1" width="1198" height="213" rx="16" fill="#201d18" stroke="#3a352c" stroke-width="2"/>
-  <rect x="1" y="1" width="7" height="213" fill="#f06a3b"/>
-  <text x="48" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#f06a3b">01</text>
-  <text x="168" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#f6f1e7">Brandflux</text>
-  <rect x="1020" y="34" width="110" height="36" rx="18" fill="#f06a3b"/><text x="1075" y="59" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#fffdf8">LIVE</text>
-  <text x="168" y="108" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#cfc4ae">AI-powered brand management for content creation, approvals and publishing across</text><text x="168" y="142" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#cfc4ae">six social platforms, with team collaboration and analytics.</text>
-  <text x="168" y="192" font-family="Helvetica, Arial, sans-serif" font-size="21" font-style="italic" fill="#f06a3b">Next.js · FastAPI · TypeScript · Gemini AI · OAuth APIs</text>
-</svg>

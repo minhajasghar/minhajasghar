@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-label="MRS Agro Chemicals — Bilingual corporate website and administration platform for an agribusiness client, featuring product catalogues, franchise inquiries and content management.">
-  <rect x="1" y="1" width="1198" height="213" rx="16" fill="#201d18" stroke="#3a352c" stroke-width="2"/>
-  <rect x="1" y="1" width="7" height="213" fill="#f06a3b"/>
-  <text x="48" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#f06a3b">05</text>
-  <text x="168" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#f6f1e7">MRS Agro Chemicals</text>
-  
-  <text x="168" y="108" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#cfc4ae">Bilingual corporate website and administration platform for an agribusiness</text><text x="168" y="142" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#cfc4ae">client, featuring product catalogues, franchise inquiries and content management.</text>
-  <text x="168" y="192" font-family="Helvetica, Arial, sans-serif" font-size="21" font-style="italic" fill="#f06a3b">Next.js · TypeScript · Tailwind CSS · Prisma</text>
-</svg>
