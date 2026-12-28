@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-label="Stafflytics AI — Computer vision workforce intelligence using existing IP cameras for staff activity monitoring, attendance and operational insights.">
+  <rect x="1" y="1" width="1198" height="213" rx="16" fill="#fffdf8" stroke="#e7dcc8" stroke-width="2"/>
+  <rect x="1" y="1" width="7" height="213" fill="#e4572e"/>
+  <text x="48" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#e4572e">02</text>
+  <text x="168" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#171512">Stafflytics AI</text>
+  
+  <text x="168" y="108" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#5c5347">Computer vision workforce intelligence using existing IP cameras for staff</text><text x="168" y="142" font-family="Helvetica, Arial, sans-serif" font-size="25" fill="#5c5347">activity monitoring, attendance and operational insights.</text>
+  <text x="168" y="192" font-family="Helvetica, Arial, sans-serif" font-size="21" font-style="italic" fill="#e4572e">YOLO · OpenCV · Flask · RTSP · Gemini API</text>
+</svg>

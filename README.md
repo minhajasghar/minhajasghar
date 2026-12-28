@@ -17,76 +17,37 @@ Currently working as an **AI Engineer at TNT Innovations**, while pursuing a BS 
 
 My focus is on turning AI capabilities into usable software: connecting models, backends, interfaces and real-world workflows into complete products.
 
-## Selected Work
+<br>
 
-### 01 · [Brandflux](https://github.com/minhajasghar/brandflux) — [Live Platform](https://brandflux.tntinnov.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/selected-work-dark.svg"><img src="./assets/sections/selected-work.svg" alt="Selected Work" width="100%"></picture>
 
-AI-powered brand management for content creation, approvals and publishing across six social platforms, with team collaboration and analytics.
+<a href="https://github.com/minhajasghar/brandflux"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/brandflux-dark.svg"><img src="./assets/projects/brandflux.svg" alt="Brandflux" width="100%"></picture></a>
 
-*Next.js · FastAPI · TypeScript · Gemini AI · OAuth APIs*
+<a href="https://github.com/minhajasghar/stafflytics-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/stafflytics-dark.svg"><img src="./assets/projects/stafflytics.svg" alt="Stafflytics AI" width="100%"></picture></a>
 
----
+<a href="https://github.com/minhajasghar/chaty-waty"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/chaty-waty-dark.svg"><img src="./assets/projects/chaty-waty.svg" alt="Chaty-Waty" width="100%"></picture></a>
 
-### 02 · [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)
+<a href="https://github.com/minhajasghar/Kaambook"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/kaambook-dark.svg"><img src="./assets/projects/kaambook.svg" alt="KaamBook" width="100%"></picture></a>
 
-Computer vision workforce intelligence using existing IP cameras for staff activity monitoring, attendance and operational insights.
+<a href="https://github.com/minhajasghar/mrs-agro-chemicals"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mrs-agro-dark.svg"><img src="./assets/projects/mrs-agro.svg" alt="MRS Agro Chemicals" width="100%"></picture></a>
 
-*YOLO · OpenCV · Flask · RTSP · Gemini API*
+Brandflux is live at [brandflux.tntinnov.com](https://brandflux.tntinnov.com). Some projects are proprietary — their repositories document architecture and capabilities rather than exposing the complete source code. Product walkthroughs are available on request.
 
----
+<br>
 
-### 03 · [Chaty-Waty](https://github.com/minhajasghar/chaty-waty)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/how-i-build-dark.svg"><img src="./assets/sections/how-i-build.svg" alt="How I Build" width="100%"></picture>
 
-Multi-agent customer support across Facebook, Instagram, WhatsApp and Lazada, with order-aware responses and human handovers.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/how-i-build-panel-dark.svg"><img src="./assets/sections/how-i-build-panel.svg" alt="How I Build" width="100%"></picture>
 
-*CrewAI · Laravel · Python · Meta APIs · MySQL*
+<br>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/technical-stack-dark.svg"><img src="./assets/sections/technical-stack.svg" alt="Technical Stack" width="100%"></picture>
 
-### 04 · [KaamBook](https://github.com/minhajasghar/Kaambook)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/technical-stack-panel-dark.svg"><img src="./assets/sections/technical-stack-panel.svg" alt="Technical Stack" width="100%"></picture>
 
-Urdu-first workforce management with voice and photo work proofs, AI receipt processing, offline synchronization and payroll.
+<br>
 
-*Next.js · NestJS · Flutter · Gemini Vision · PWA*
-
----
-
-### 05 · [MRS Agro Chemicals](https://github.com/minhajasghar/mrs-agro-chemicals)
-
-Bilingual corporate website and administration platform for an agribusiness client, featuring product catalogues, franchise inquiries and content management.
-
-*Next.js · TypeScript · Tailwind CSS · Prisma*
-
----
-
-*Some projects are proprietary. Their repositories document architecture and capabilities rather than exposing the complete source code. Product walkthroughs are available on request.*
-
-## How I Build
-
-**01 — Understand the problem first.**
-Technology follows the business requirement. I start with the actual workflow before deciding which models, frameworks or architecture to use.
-
-**02 — Build beyond the model.**
-AI is only one part of the product. I work across the backend, frontend, integrations and deployment to deliver complete systems.
-
-**03 — Design for real-world use.**
-Human approvals, reliable workflows, practical interfaces and operational control are part of the architecture from day one.
-
-## Technical Stack
-
-**AI & Machine Learning**  
-Python · Machine Learning · Generative AI · Gemini AI · LangChain · RAG · CrewAI · Multi-Agent Systems
-
-**Computer Vision**  
-YOLO · OpenCV · Object Detection · Pose Estimation · Face Recognition · Real-Time Video Processing
-
-**Full-Stack Development**  
-TypeScript · JavaScript · Next.js · React · Node.js · FastAPI · Flask · Laravel · NestJS
-
-**Databases & Infrastructure**  
-PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 · Vercel · VPS Deployment
-
-## GitHub Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sections/github-activity-dark.svg"><img src="./assets/sections/github-activity.svg" alt="GitHub Activity" width="100%"></picture>
 
 <p align="center">
   <picture>
@@ -102,6 +63,6 @@ PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 ·
   </picture>
 </p>
 
----
+<br>
 
 <p align="center"><i>Building real-world products, not just demos.</i></p>
