@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="268" viewBox="0 0 800 268" role="img" aria-label="Chaty-Waty">
+  <rect width="800" height="268" fill="#f6f1e7"/>
+  <rect x="10" y="10" width="780" height="248" fill="none" stroke="#e7dcc8" stroke-width="2"/>
+  <text x="742" y="238" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-style="italic" fill="#e7dcc8" opacity="0.6" text-anchor="middle">C</text>
+  <text x="42" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-style="italic" fill="#e4572e">03</text>
+  <text x="150" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#171512">Chaty-Waty</text>
+  <text x="752" y="52" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#0e5a56" text-anchor="end">SHOWCASE</text>
+  <text x="150" y="118" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#5c5347">Multi-agent customer service across Facebook,</text><text x="150" y="152" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#5c5347">Instagram, WhatsApp and Lazada — order-aware</text><text x="150" y="186" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#5c5347">replies, with human handover.</text>
+  <rect x="150" y="222" width="42" height="3" fill="#e4572e"/>
+  <text x="206" y="232" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2" fill="#171512">CREWAI · LARAVEL · PYTHON · META APIS</text>
+</svg>
