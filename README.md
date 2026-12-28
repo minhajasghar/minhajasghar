@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/header-dark.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <img src="./assets/header-ink.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio-card-dark.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></a>
-  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin-card-dark.svg" alt="LinkedIn — in/minhajasghar" width="272"></a>
-  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email-card-dark.svg" alt="Email — minhajasghar5@gmail.com" width="272"></a>
+  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio-card-ink.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin-card-ink.svg" alt="LinkedIn — in/minhajasghar" width="272"></a>
+  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email-card-ink.svg" alt="Email — minhajasghar5@gmail.com" width="272"></a>
 </p>
 
 <br>
