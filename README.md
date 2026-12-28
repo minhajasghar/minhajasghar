@@ -1,14 +1,13 @@
 
+<p align="center">
+  <img src="./assets/header-v11.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+</p>
 
-\<p align="center">
-&#x20; \<img src="./assets/header-v11.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://minhajasghar.vercel.app](https://minhajasghar.vercel.app)">\<img src="./assets/contact/portfolio.svg" alt="Portfolio" width="272">\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/minhajasghar](https://www.linkedin.com/in/minhajasghar)">\<img src="./assets/contact/linkedin.svg" alt="LinkedIn" width="272">\</a>
-&#x20; \<a href="mailto\:minhajasghar5\@gmail.com">\<img src="./assets/contact/email.svg" alt="Email" width="272">\</a>
-\</p>
+<p align="center">
+  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio.svg" alt="Portfolio" width="272"></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin.svg" alt="LinkedIn" width="272"></a>
+  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email.svg" alt="Email" width="272"></a>
+</p>
 
 I build and ship AI-powered products — from computer vision systems running on live cameras to multi-agent platforms handling real customer interactions.
 
@@ -20,13 +19,12 @@ My focus is on turning AI capabilities into usable software: connecting models, 
 
 ## Selected Work
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-\<a href="[https://github.com/minhajasghar/brandflux](https://github.com/minhajasghar/brandflux)">
-\<img src="./assets/brandflux.svg" width="100%" alt="Brandflux">
-\</a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/minhajasghar/brandflux">
+<img src="./assets/brandflux.svg" width="100%" alt="Brandflux">
+</a>
 
 ### Brandflux
 
@@ -36,9 +34,11 @@ AI-powered brand management for content creation, approvals and publishing acros
 
 [Live Platform ↗](https://brandflux.tntinnov.com) · [Repository ↗](https://github.com/minhajasghar/brandflux)
 
-\</td> \<td width="50%" valign="top">
-
-\<a href="[https://github.com/minhajasghar/stafflytics-ai](https://github.com/minhajasghar/stafflytics-ai)"> \<img src="./assets/stafflytics.svg" width="100%" alt="Stafflytics AI"> \</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/minhajasghar/stafflytics-ai">
+<img src="./assets/stafflytics.svg" width="100%" alt="Stafflytics AI">
+</a>
 
 ### Stafflytics AI
 
@@ -48,14 +48,13 @@ Computer vision workforce intelligence using existing IP cameras for staff activ
 
 [Repository ↗](https://github.com/minhajasghar/stafflytics-ai)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-\<a href="[https://github.com/minhajasghar/chaty-waty](https://github.com/minhajasghar/chaty-waty)">
-\<img src="./assets/chaty-waty.svg" width="100%" alt="Chaty-Waty">
-\</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/minhajasghar/chaty-waty">
+<img src="./assets/chaty-waty.svg" width="100%" alt="Chaty-Waty">
+</a>
 
 ### Chaty-Waty
 
@@ -65,12 +64,11 @@ Multi-agent customer support across Facebook, Instagram, WhatsApp and Lazada, wi
 
 [Repository ↗](https://github.com/minhajasghar/chaty-waty)
 
-\</td>
-\<td width="50%" valign="top">
-
-\<a href="[https://github.com/minhajasghar/Kaambook](https://github.com/minhajasghar/Kaambook)">
-\<img src="./assets/kaambook.svg" width="100%" alt="KaamBook">
-\</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/minhajasghar/Kaambook">
+<img src="./assets/kaambook.svg" width="100%" alt="KaamBook">
+</a>
 
 ### KaamBook
 
@@ -80,14 +78,13 @@ Urdu-first workforce management with voice and photo work proofs, AI receipt pro
 
 [Repository ↗](https://github.com/minhajasghar/Kaambook)
 
-\</td>
-\</tr>
-\<tr>
-\<td colspan="2" valign="top">
-
-\<a href="[https://github.com/minhajasghar/mrs-agro-chemicals](https://github.com/minhajasghar/mrs-agro-chemicals)">
-\<img src="./assets/mrs-agro.svg" width="100%" alt="MRS Agro Chemicals">
-\</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/minhajasghar/mrs-agro-chemicals">
+<img src="./assets/mrs-agro.svg" width="100%" alt="MRS Agro Chemicals">
+</a>
 
 ### MRS Agro Chemicals
 
@@ -97,11 +94,13 @@ Bilingual corporate website and administration platform for an agribusiness clie
 
 [Repository ↗](https://github.com/minhajasghar/mrs-agro-chemicals)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-\<p align="center">\<i>Some projects are proprietary. Their repositories document architecture and capabilities rather than exposing the complete source code. Product walkthroughs are available on request.\</i>\</p>
+<p align="center">
+  <i>Some projects are proprietary. Their repositories document architecture and capabilities rather than exposing the complete source code. Product walkthroughs are available on request.</i>
+</p>
 
 ---
 
@@ -141,10 +140,10 @@ PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 ·
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building real-world products, not just demos.\</i>
-\</p>
+<p align="center">
+  <i>Building real-world products, not just demos.</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="./assets/footer-v2.svg" width="100%" alt="Footer">
-\</p>
+<p align="center">
+  <img src="./assets/footer-v2.svg" width="100%" alt="Footer">
+</p>
