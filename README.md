@@ -1,11 +1,14 @@
 <p align="center">
-  <img src="./assets/header-v12.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <img src="./assets/header-v12.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio-card-v2.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></a>
-  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin-card-v2.svg" alt="LinkedIn — in/minhajasghar" width="272"></a>
-  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email-card-v2.svg" alt="Email — minhajasghar5@gmail.com" width="272"></a>
+  <a href="https://minhajasghar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact/portfolio-card-dark.svg"><img src="./assets/contact/portfolio-card-v2.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></picture></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact/linkedin-card-dark.svg"><img src="./assets/contact/linkedin-card-v2.svg" alt="LinkedIn — in/minhajasghar" width="272"></picture></a>
+  <a href="mailto:minhajasghar5@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact/email-card-dark.svg"><img src="./assets/contact/email-card-v2.svg" alt="Email — minhajasghar5@gmail.com" width="272"></picture></a>
 </p>
 
 I build and ship AI-powered products — from computer vision systems running on live cameras to multi-agent platforms handling real customer interactions.
@@ -86,11 +89,17 @@ PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 ·
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=minhajasghar&hide_border=true&background=F6F1E7&ring=E4572E&fire=E4572E&currStreakLabel=171512&sideLabels=171512&currStreakNum=171512&sideNums=171512&dates=5C5347" alt="GitHub contribution streak" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=minhajasghar&hide_border=true&background=171512&ring=F06A3B&fire=F06A3B&currStreakLabel=F6F1E7&sideLabels=F6F1E7&currStreakNum=F6F1E7&sideNums=F6F1E7&dates=CFC4AE">
+    <img src="https://streak-stats.demolab.com?user=minhajasghar&hide_border=true&background=F6F1E7&ring=E4572E&fire=E4572E&currStreakLabel=171512&sideLabels=171512&currStreakNum=171512&sideNums=171512&dates=5C5347" alt="GitHub contribution streak" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=minhajasghar&bg_color=F6F1E7&color=171512&line=E4572E&point=E4572E&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=minhajasghar&bg_color=171512&color=F6F1E7&line=F06A3B&point=F06A3B&area=true&hide_border=true">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=minhajasghar&bg_color=F6F1E7&color=171512&line=E4572E&point=E4572E&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%">
+  </picture>
 </p>
 
 ---
