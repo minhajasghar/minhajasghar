@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio.svg" alt="Portfolio" width="205"></a>
-  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin.svg" alt="LinkedIn" width="205"></a>
-  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email.svg" alt="Email" width="205"></a>
+  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio.svg" alt="Portfolio" width="272"></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin.svg" alt="LinkedIn" width="272"></a>
+  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email.svg" alt="Email" width="272"></a>
 </p>
 
 I build and ship AI-powered products — from computer vision systems running on live cameras to multi-agent platforms handling real customer interactions.
