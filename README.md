@@ -21,7 +21,7 @@ I build AI systems that run in production — computer vision on live cameras, m
 </p>
 
 <p align="center">
-  <img src="./assets/heading-selected-work.svg" alt="Selected work — systems, not demos" width="100%">
+  <img src="./assets/heading-selected-work-v2.svg" alt="Selected work — systems, not demos" width="100%">
 </p>
 
 ### 01 · [Brandflux](https://github.com/minhajasghar/brandflux) — *live at [brandflux.tntinnov.com](https://brandflux.tntinnov.com)*
@@ -36,7 +36,7 @@ AI brand studio that creates, schedules and publishes across six platforms, with
 
 ### 02 · [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)
 
-<img src="./assets/banners/stafflytics.svg" alt="" width="100%">
+<img src="./assets/banners/stafflytics-v2.svg" alt="" width="100%">
 
 Workforce intelligence from existing IP cameras: staff tracking, automated attendance, peak-hour analysis and payroll insights.
 
