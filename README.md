@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio-card.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></a>
-  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin-card.svg" alt="LinkedIn — in/minhajasghar" width="272"></a>
-  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email-card.svg" alt="Email — minhajasghar5@gmail.com" width="272"></a>
+  <a href="https://minhajasghar.vercel.app"><img src="./assets/contact/portfolio-card-v2.svg" alt="Portfolio — minhajasghar.vercel.app" width="272"></a>
+  <a href="https://www.linkedin.com/in/minhajasghar"><img src="./assets/contact/linkedin-card-v2.svg" alt="LinkedIn — in/minhajasghar" width="272"></a>
+  <a href="mailto:minhajasghar5@gmail.com"><img src="./assets/contact/email-card-v2.svg" alt="Email — minhajasghar5@gmail.com" width="272"></a>
 </p>
 
 I build and ship AI-powered products — from computer vision systems running on live cameras to multi-agent platforms handling real customer interactions.
@@ -86,7 +86,7 @@ PostgreSQL · MySQL · SQLite · Prisma · REST APIs · OAuth · Nginx · PM2 ·
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=minhajasghar&hide_border=true&background=F6F1E7&ring=E4572E&fire=E4572E&currStreakLabel=171512&sideLabels=171512&currStreakNum=171512&sideNums=171512&dates=5C5347" alt="GitHub contribution streak" width="62%">
+  <img src="https://streak-stats.demolab.com?user=minhajasghar&hide_border=true&background=F6F1E7&ring=E4572E&fire=E4572E&currStreakLabel=171512&sideLabels=171512&currStreakNum=171512&sideNums=171512&dates=5C5347" alt="GitHub contribution streak" width="100%">
 </p>
 
 <p align="center">
