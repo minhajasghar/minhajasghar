@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="120" viewBox="0 0 380 120" role="img" aria-label="Portfolio — minhajasghar.vercel.app">
+  <rect x="1" y="1" width="378" height="118" rx="14" fill="#f6f1e7" stroke="#e7dcc8" stroke-width="2"/>
+  <rect x="1" y="1" width="6" height="118" fill="#e4572e"/>
+  <circle cx="54" cy="60" r="19" fill="none" stroke="#171512" stroke-width="3"/><path d="M35 60h38M54 41c7 7 7 31 0 38M54 41c-7 7-7 31 0 38" fill="none" stroke="#171512" stroke-width="2"/>
+  <text x="96" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#171512">Portfolio</text>
+  <text x="96" y="88" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#5c5347">minhajasghar.vercel.app</text>
+</svg>
