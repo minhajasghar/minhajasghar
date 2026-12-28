@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-v9.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <img src="./assets/header-v10.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
 </p>
 
 <p align="center">
