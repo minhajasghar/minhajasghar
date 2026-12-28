@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
+  <img src="./assets/header-v3.svg" alt="Minhaj Asghar — AI Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -23,17 +23,35 @@ I build AI systems that run in production — computer vision on live cameras, m
 
 ### Selected work
 
-<a href="https://github.com/minhajasghar/brandflux"><img src="./assets/cards/01-brandflux.svg" alt="01 — Brandflux, live at brandflux.tntinnov.com. AI brand studio that creates, schedules and publishes across six platforms, with team approvals and live analytics. Next.js, FastAPI, TypeScript, Gemini AI." width="100%"></a>
+#### 01 · [Brandflux](https://github.com/minhajasghar/brandflux) — *live at [brandflux.tntinnov.com](https://brandflux.tntinnov.com)*
 
-<p align="right"><a href="https://brandflux.tntinnov.com">Open the live platform ↗</a></p>
+AI brand studio that creates, schedules and publishes across six platforms, with team approvals and live analytics.
 
-<a href="https://github.com/minhajasghar/stafflytics-ai"><img src="./assets/cards/02-stafflytics-ai.svg" alt="02 — Stafflytics AI. Workforce intelligence from existing IP cameras: staff tracking, automated attendance, peak-hour analysis and payroll insights. YOLO, OpenCV, Flask, RTSP, Gemini API." width="100%"></a>
+`Next.js` `FastAPI` `TypeScript` `Gemini AI` `OAuth APIs`
 
-<a href="https://github.com/minhajasghar/chaty-waty"><img src="./assets/cards/03-chaty-waty.svg" alt="03 — Chaty-Waty. Multi-agent customer service across Facebook, Instagram, WhatsApp and Lazada, order-aware replies with human handover. CrewAI, Laravel, Python, Meta APIs." width="100%"></a>
+#### 02 · [Stafflytics AI](https://github.com/minhajasghar/stafflytics-ai)
 
-<a href="https://github.com/minhajasghar/Kaambook"><img src="./assets/cards/04-kaambook.svg" alt="04 — KaamBook. Urdu-first owner-worker platform for Pakistan's trades: voice and photo proofs, AI receipt reading, offline sync and payroll. Next.js, NestJS, Flutter, Gemini Vision." width="100%"></a>
+Workforce intelligence from existing IP cameras: staff tracking, automated attendance, peak-hour analysis and payroll insights.
 
-<a href="https://github.com/minhajasghar/mrs-agro-chemicals"><img src="./assets/cards/05-mrs-agro-chemicals.svg" alt="05 — MRS Agro Chemicals. Bilingual corporate website and admin platform for an agribusiness client: catalogue, franchise inquiries and content management. Next.js, TypeScript, Tailwind, Prisma." width="100%"></a>
+`YOLO` `OpenCV` `Flask` `RTSP` `Gemini API`
+
+#### 03 · [Chaty-Waty](https://github.com/minhajasghar/chaty-waty)
+
+Multi-agent customer service across Facebook, Instagram, WhatsApp and Lazada — order-aware replies, with human handover.
+
+`CrewAI` `Laravel` `Python` `Meta APIs` `MySQL`
+
+#### 04 · [KaamBook](https://github.com/minhajasghar/Kaambook)
+
+Urdu-first owner–worker platform for Pakistan's trades: voice and photo proofs, AI receipt reading, offline sync and payroll.
+
+`Next.js` `NestJS` `Flutter` `Gemini Vision` `PWA`
+
+#### 05 · [MRS Agro Chemicals](https://github.com/minhajasghar/mrs-agro-chemicals)
+
+Bilingual corporate website and admin platform for an agribusiness client: catalogue, franchise inquiries and content management.
+
+`Next.js` `TypeScript` `Tailwind CSS` `Prisma`
 
 *Some of this work is proprietary, so those repositories document the architecture and features rather than the source. Walkthroughs available on request.*
 
