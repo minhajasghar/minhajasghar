@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  <sub>AI ENGINEERING&nbsp; · &nbsp;COMPUTER VISION&nbsp; · &nbsp;PRODUCT DEVELOPMENT</sub>
-</p>
+<sub>AI ENGINEERING&nbsp; · &nbsp;COMPUTER VISION&nbsp; · &nbsp;APPLIED AI</sub></p>
 
 <p align="center">
   <a href="#about">ABOUT</a> &nbsp;·&nbsp;
