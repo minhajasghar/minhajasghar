@@ -175,9 +175,9 @@ A selection of products and systems I've worked on, across AI automation, comput
 
 ## Education
 
-**Superior University**  
-BS Artificial Intelligence · Currently pursuing
-
+**The Superior University**  
+BS Artificial Intelligence 
+2023 - 2027
 ---
 
 ## GitHub Activity
